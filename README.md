@@ -231,3 +231,19 @@ GitHub: https://github.com/Swathipodugu
 ## Project Repository
 
 https://github.com/Swathipodugu/DevPulse
+## Application Screenshots
+
+### Admin Dashboard
+![Admin Dashboard](docs/Screenshots/admin-dashboard.png.jpeg)
+
+### Developer Dashboard
+![Developer Dashboard](docs/Screenshots/developer-dashboard.png.jpeg)
+
+### Services
+![Services](docs/Screenshots/services.png.jpeg)
+
+### Incidents
+![Incidents](docs/Screenshots/incidents.png.jpeg)
+
+### Incident Details
+![Incident Details](docs/Screenshots/incident-details.png.jpeg)
